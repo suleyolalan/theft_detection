@@ -1,6 +1,6 @@
 # Hırsızlık Tespiti (Pose Estimation ile)
 
-Bir tezgâhın iki tarafında satıcı ve alıcı olduğu bir senaryoda, alıcının satıcı yokken tezgâhın öbür tarafına uzanmasını yakalayıp alarm veren bir uygulama.
+Bir tezgahın iki tarafında satıcı ve alıcı olduğu bir senaryoda, alıcının satıcı yokken tezgahın öbür tarafına uzanmasını yakalayıp alarm veren bir uygulama.
 
 **Kullandıklarım:** Python, OpenCV, Ultralytics YOLO11n-pose, `winsound`
 
@@ -15,7 +15,7 @@ Bir tezgâhın iki tarafında satıcı ve alıcı olduğu bir senaryoda, alıcı
 5. `tespit2/kendim_yaziyorum.py` dosyasında aynı uygulamayı sıfırdan tekrar yazıp geliştirdim:
    - `predict` yerine `track` kullandım. Böylece her kişiye kareler arasında kalıcı bir ID atanıyor.
    - Alıcı tarafından satıcı tarafına geçen kişiyi kalıcı olarak "hırsız" işaretledim. O kişi satıcı bölgesinde kaldığı sürece ekran kırmızıya dönüyor.
-   - Gövdedeki diğer eklem noktalarının çoğunluğu hâlâ sağdaysa ve yalnızca baş ve el uzanıyorsa bunu da şüpheli sayan bir kontrol ekledim.
+   - Gövdedeki diğer eklem noktalarının çoğunluğu hala sağdaysa ve yalnızca baş ve el uzanıyorsa bunu da şüpheli sayan bir kontrol ekledim.
    - Alarm sesi, durum değişince bir kez başlayıp bitecek şekilde çalışıyor.
 
 ## Sonuç
